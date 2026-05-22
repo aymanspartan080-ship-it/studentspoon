@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Spoon - Home</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<a href="ingredientspage.html">Go to Ingredients Page</a>
+<nav>
+    <h1>Student Spoon</h1>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="ingredientspage.html">Upload Ingredients</a>
+        <a href="login.html">Login</a>
+        <a href="profile.html">Profile</a>
+    </div>
+</nav>
+
+<div class="container">
+
+<h2>Recipes</h2>
+
+<input type="text" placeholder="Search recipes..." onkeyup="searchRecipes(this.value)">
+
+<div class="recipe-grid">
+
+    <div class="card">
+        <h3>Budget Pasta</h3>
+        <p>£1.50 per serving</p>
+        <button onclick="favourite(this)">Favourite</button>
+    </div>
+
+    <div class="card">
+        <h3>Student Curry</h3>
+        <p>£2.00 per serving</p>
+        <button onclick="favourite(this)">Favourite</button>
+    </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
